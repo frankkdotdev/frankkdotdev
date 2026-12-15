@@ -4,10 +4,7 @@ Software developer based in London. Working across design, technology and the we
 
 [Website](https://www.frankk.dev) ↗ · [CV](https://www.frankk.dev/Frank-McNulty-CV.pdf) ↗ · [me@frankk.dev](mailto:me@frankk.dev)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.frankk.dev/readme/readout-dark.svg">
-  <img src="https://www.frankk.dev/readme/readout-light.svg" alt="Available for contract roles. Senior full-stack engineer, five years across agency, product and SaaS teams, building across frontend, AI, creative and backend, based in London." width="100%">
-</picture>
+<a href="https://www.frankk.dev"><img src="https://www.frankk.dev/readme/showcase.gif" alt="A loop through my projects: frankk.dev, TaskOwl, Piper, RevuKit, Instagram Feed and Meerkat" width="100%"></a>
 
 ---
 
@@ -32,4 +29,3 @@ A helpful AI assistant, built to understand site content, guide visitors and cap
 A task management application for organising projects, priorities and everyday work.
 
 ---
-
